@@ -1,0 +1,180 @@
+{
+  "books": [
+    {
+      "filename": "01_Animals_and_Sounds.cbz",
+      "preview": "preview_01_animals.png",
+      "preview_cols": 4,
+      "type": "word",
+      "cover": {
+        "title": "Animals &\nSounds",
+        "subtitle": "Read & Roar Together!",
+        "featured": ["cat", "dog", "lion", "elephant"]
+      },
+      "pages": [
+        { "slug": "cat", "word": "Cat", "caption": "\"Meow, meow!\"" },
+        { "slug": "dog", "word": "Dog", "caption": "\"Woof, woof!\"" },
+        { "slug": "cow", "word": "Cow", "caption": "\"Moo, moo!\"" },
+        { "slug": "duck", "word": "Duck", "caption": "\"Quack, quack!\"" },
+        { "slug": "pig", "word": "Pig", "caption": "\"Oink, oink!\"" },
+        { "slug": "sheep", "word": "Sheep", "caption": "\"Baa, baa!\"" },
+        { "slug": "lion", "word": "Lion", "caption": "\"Roar!\"" },
+        { "slug": "frog", "word": "Frog", "caption": "\"Ribbit, ribbit!\"" },
+        { "slug": "owl", "word": "Owl", "caption": "\"Hoo, hoo!\"" },
+        { "slug": "elephant", "word": "Elephant", "caption": "\"Toot, toot!\"" }
+      ]
+    },
+    {
+      "filename": "02_Vehicles_Go.cbz",
+      "preview": "preview_02_vehicles.png",
+      "preview_cols": 3,
+      "type": "word",
+      "cover": {
+        "title": "Vehicles Go!",
+        "subtitle": "Wheels, Wings & Waves",
+        "featured": ["car", "train", "firetruck", "rocket"]
+      },
+      "pages": [
+        { "slug": "car", "word": "Car", "caption": "\"Beep, beep!\"" },
+        { "slug": "bus", "word": "Bus", "caption": "\"Vroom, vroom!\"" },
+        { "slug": "train", "word": "Train", "caption": "\"Choo, choo!\"" },
+        { "slug": "airplane", "word": "Airplane", "caption": "\"Whoosh!\"" },
+        { "slug": "boat", "word": "Boat", "caption": "\"Splash, splash!\"" },
+        { "slug": "firetruck", "word": "Fire Truck", "caption": "\"Wee-woo!\"" },
+        { "slug": "bicycle", "word": "Bicycle", "caption": "\"Ring, ring!\"" },
+        { "slug": "rocket", "word": "Rocket", "caption": "\"3, 2, 1, Blast off!\"" }
+      ]
+    },
+    {
+      "filename": "03_Numbers_1_to_10.cbz",
+      "preview": "preview_03_numbers.png",
+      "preview_cols": 4,
+      "type": "counting",
+      "cover": {
+        "title": "Numbers\n1 to 10",
+        "subtitle": "Let's Point & Count!",
+        "featured": ["sun", "apple", "star", "balloon"]
+      },
+      "pages": [
+        { "count": 1, "label": "One Sun", "slug": "sun" },
+        { "count": 2, "label": "Two Ducks", "slug": "duck" },
+        { "count": 3, "label": "Three Apples", "slug": "apple" },
+        { "count": 4, "label": "Four Cars", "slug": "car" },
+        { "count": 5, "label": "Five Stars", "slug": "star" },
+        { "count": 6, "label": "Six Fish", "slug": "fish" },
+        { "count": 7, "label": "Seven Flowers", "slug": "flower" },
+        { "count": 8, "label": "Eight Balloons", "slug": "balloon" },
+        { "count": 9, "label": "Nine Butterflies", "slug": "butterfly" },
+        { "count": 10, "label": "Ten Balls", "slug": "ball" }
+      ]
+    },
+    {
+      "filename": "04_My_First_ABC.cbz",
+      "preview": ["preview_04_abc_1.png", "preview_04_abc_2.png"],
+      "preview_cols": 4,
+      "preview_split": 14,
+      "type": "abc",
+      "cover": {
+        "title": "My First ABC",
+        "subtitle": "A to Z Picture Book",
+        "featured": ["apple", "giraffe", "moon", "zebra"]
+      },
+      "pages": [
+        { "letter": "A", "word": "Apple", "slug": "apple" },
+        { "letter": "B", "word": "Bus", "slug": "bus" },
+        { "letter": "C", "word": "Cat", "slug": "cat" },
+        { "letter": "D", "word": "Dog", "slug": "dog" },
+        { "letter": "E", "word": "Elephant", "slug": "elephant" },
+        { "letter": "F", "word": "Fish", "slug": "fish" },
+        { "letter": "G", "word": "Giraffe", "slug": "giraffe" },
+        { "letter": "H", "word": "Hat", "slug": "hat" },
+        { "letter": "I", "word": "Ice Cream", "slug": "icecream" },
+        { "letter": "J", "word": "Jellyfish", "slug": "jellyfish" },
+        { "letter": "K", "word": "Kite", "slug": "kite" },
+        { "letter": "L", "word": "Lion", "slug": "lion" },
+        { "letter": "M", "word": "Moon", "slug": "moon" },
+        { "letter": "N", "word": "Nest", "slug": "nest" },
+        { "letter": "O", "word": "Owl", "slug": "owl" },
+        { "letter": "P", "word": "Pig", "slug": "pig" },
+        { "letter": "Q", "word": "Quilt", "slug": "quilt" },
+        { "letter": "R", "word": "Rocket", "slug": "rocket" },
+        { "letter": "S", "word": "Sun", "slug": "sun" },
+        { "letter": "T", "word": "Train", "slug": "train" },
+        { "letter": "U", "word": "Umbrella", "slug": "umbrella" },
+        { "letter": "V", "word": "Violin", "slug": "violin" },
+        { "letter": "W", "word": "Whale", "slug": "whale" },
+        { "letter": "X", "word": "Xylophone", "slug": "xylophone" },
+        { "letter": "Y", "word": "Yo-yo", "slug": "yoyo" },
+        { "letter": "Z", "word": "Zebra", "slug": "zebra" }
+      ]
+    },
+    {
+      "filename": "05_Fruits_and_Food.cbz",
+      "preview": "preview_05_fruits.png",
+      "preview_cols": 4,
+      "type": "word",
+      "cover": {
+        "title": "Fruits &\nFood",
+        "subtitle": "Yummy Bites Every Day!",
+        "featured": ["apple", "banana", "watermelon", "cake"]
+      },
+      "pages": [
+        { "slug": "apple", "word": "Apple", "caption": "\"Crunch, crunch!\"" },
+        { "slug": "banana", "word": "Banana", "caption": "\"Peel and eat!\"" },
+        { "slug": "grapes", "word": "Grapes", "caption": "\"Sweet little bunch!\"" },
+        { "slug": "watermelon", "word": "Watermelon", "caption": "\"Juicy and cool!\"" },
+        { "slug": "strawberry", "word": "Strawberry", "caption": "\"Yummy red berry!\"" },
+        { "slug": "orange", "word": "Orange", "caption": "\"Squeeze for juice!\"" },
+        { "slug": "bread", "word": "Bread", "caption": "\"Soft and warm!\"" },
+        { "slug": "milk", "word": "Milk", "caption": "\"Sip, sip, yum!\"" },
+        { "slug": "egg", "word": "Egg", "caption": "\"Crack, crack!\"" },
+        { "slug": "cake", "word": "Cake", "caption": "\"Happy birthday!\"" }
+      ]
+    },
+    {
+      "filename": "06_Shapes_and_Opposites.cbz",
+      "preview": "preview_06_shapes.png",
+      "preview_cols": 4,
+      "type": "word",
+      "cover": {
+        "title": "Shapes &\nOpposites",
+        "subtitle": "Look, Point & Learn!",
+        "featured": ["shape_circle", "shape_square", "shape_triangle", "shape_heart"]
+      },
+      "pages": [
+        { "slug": "shape_circle", "word": "Circle", "caption": "\"Round and round!\"" },
+        { "slug": "shape_square", "word": "Square", "caption": "\"Four equal sides!\"" },
+        { "slug": "shape_triangle", "word": "Triangle", "caption": "\"Three pointy corners!\"" },
+        { "slug": "shape_star", "word": "Star", "caption": "\"Twinkle, twinkle!\"" },
+        { "slug": "shape_heart", "word": "Heart", "caption": "\"Full of love!\"" },
+        { "slug": "shape_rectangle", "word": "Rectangle", "caption": "\"Like a little door!\"" },
+        { "slug": "opp_big_small", "word": "Big & Small", "caption": "\"Big ball, little ball!\"" },
+        { "slug": "opp_day_night", "word": "Day & Night", "caption": "\"Bright sun, sleepy moon!\"" },
+        { "slug": "opp_up_down", "word": "Up & Down", "caption": "\"Go up high, go down low!\"" },
+        { "slug": "opp_happy_sleepy", "word": "Happy & Sleepy", "caption": "\"Big smile, time for bed!\"" }
+      ]
+    },
+    {
+      "filename": "07_My_Day_at_Home.cbz",
+      "preview": "preview_07_my_day.png",
+      "preview_cols": 4,
+      "type": "word",
+      "cover": {
+        "title": "My Day\nat Home",
+        "subtitle": "From Morning to Night!",
+        "featured": ["bed", "book", "teddy", "bathtub"]
+      },
+      "pages": [
+        { "slug": "bed", "word": "Bed", "caption": "\"Wake up, good morning!\"" },
+        { "slug": "toothbrush", "word": "Toothbrush", "caption": "\"Brush, brush, brush!\"" },
+        { "slug": "shirt", "word": "Shirt", "caption": "\"Arms in, dressed up!\"" },
+        { "slug": "shoes", "word": "Shoes", "caption": "\"Ready to walk!\"" },
+        { "slug": "cup", "word": "Cup", "caption": "\"Sip some water!\"" },
+        { "slug": "spoon", "word": "Spoon", "caption": "\"Scoop, scoop, yum!\"" },
+        { "slug": "book", "word": "Book", "caption": "\"Let's read a story!\"" },
+        { "slug": "teddy", "word": "Teddy Bear", "caption": "\"Big warm hug!\"" },
+        { "slug": "bathtub", "word": "Bathtub", "caption": "\"Splash in the bubbles!\"" },
+        { "slug": "moon", "word": "Goodnight", "caption": "\"Time to sleep, shhh!\"" }
+      ]
+    }
+  ]
+}
