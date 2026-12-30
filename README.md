@@ -6,6 +6,16 @@ Bộ kit tùy biến toàn diện cho **Kindle Paperwhite 4 (10th Gen, Firmware 
 - Quy tắc dự án: [AGENTS.md](AGENTS.md) · [.agents/rules/koreader-lua.md](.agents/rules/koreader-lua.md) · [.agents/rules/books-windows.md](.agents/rules/books-windows.md)
 - Trạng thái & memory hiện tại: [MEMORY.md](MEMORY.md)
 
+## Ảnh giao diện trên Kindle Paperwhite 4
+
+| Màn hình chính (Home Hub) | Tủ Sách Bé 2×2 (Khóa kín) | Đọc sách Bé (2 mũi tên `◀`/`▶`) |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/01_home.png" alt="Home Hub" width="270" /> | <img src="docs/screenshots/02_kids_shelf.png" alt="Tủ Sách Bé 2x2" width="270" /> | <img src="docs/screenshots/03_kids_reader.png" alt="Đọc sách Bé" width="270" /> |
+
+| Tủ Sách Bố Mẹ | Nhận sách qua Wi-Fi (IP minh họa) |
+| :---: | :---: |
+| <img src="docs/screenshots/04_parent_shelf.png" alt="Tủ Sách Bố Mẹ" width="270" /> | <img src="docs/screenshots/05_wifi_receiver.png" alt="Nhận sách qua Wi-Fi" width="270" /> |
+
 ## Cấu trúc thư mục
 
 ```text
@@ -19,6 +29,7 @@ kindlechild/
 │   ├── output/               # 7 cuốn sách .cbz ZIP_STORED chuẩn 1072×1448 cho PW4
 │   └── previews/             # 8 bảng xem trước toàn bộ trang sách
 ├── docs/
+│   ├── screenshots/          # 5 ảnh giao diện Kindle PW4 hiển thị trong README
 │   └── HUONG_DAN_CAI_DAT_PW4.md
 ├── extensions/
 │   └── gambatte-k2/
